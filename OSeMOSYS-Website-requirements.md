@@ -53,7 +53,7 @@ The Weebly account on which the OSeMOSYS website is currently hosted is register
 
 In order to enable collaborative website editing and contributions from possible interested parties, two main alternative solutions to Weebly can be considered:
 * [WordPress](https://wordpress.com/): free and open-source content management system, it offers multi-users websites (e.g. [oemof](https://oemof.org/))
-* [GitHub Pages](https://pages.github.com/): allows to host a website on a repository (e.g. [Calliope](https://www.callio.pe/)) - the repository can be easily created under the existing [OSeMOSYS GitHub organization](https://github.com/OSeMOSYS) and existing contributors to the OSeMOSYS repository could easily get access and follow same guidelines to contribute to the code, the website, the documentation, etc.
+* [GitHub Pages](https://pages.github.com/): allows to host a website on a GitHub repository (e.g. [Calliope](https://www.callio.pe/)) - the repository can be easily created under the existing [OSeMOSYS GitHub organization](https://github.com/OSeMOSYS) and existing contributors to the OSeMOSYS repository could easily get access and follow same guidelines to contribute to the code, the website, the documentation, etc.
 
 ### Community Mapping
 In order to reduce a bit the manual work needed to update the data input to the map, the information that have been collected so far could be used as input to a Javascript map, which would facilitate the maintenance work.
