@@ -64,7 +64,7 @@ Currently some models descriptions, documentation and results graphs are availab
 In order to avoid duplicating efforts for maintaining different web pages and models descriptions, one option would be to directly link the models GitHub repositories to the website and ensure that all the correct documentation is available in a standardized format on the related GitHub page.
 
 ### Publication list
-The manually created list of OSeMOSYS-related publications currently available on the website could be generated more easily via any reference management software, e.g. the open-source [Zotero software](https://www.zotero.org/). This would allow to easily collect correct references, DOIs and links to the relevant scientific publications, and to generate BibTex files that could facilitate correct referencing and acknowledgment.
+The manually created list of [OSeMOSYS-related publications](http://www.osemosys.org/publications1.html) currently available on the website could be generated more easily via any reference management software, e.g. the open-source [Zotero software](https://www.zotero.org/). This would allow to easily collect correct references, DOIs and links to the relevant scientific publications, and to generate BibTex files that could facilitate correct referencing and acknowledgment.
 
 
 
