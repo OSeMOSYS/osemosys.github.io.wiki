@@ -10,9 +10,11 @@ Populate new website:
    - [ ] Interfaces: update information
    - [ ] Applications: update links and descriptions + add relevant models and updates
    - [ ] Contact us + News and Events: recreate sign up form and list of past Newsletters
+   - [ ] Contact us + News and Events: add GDPR disclaimer
    - [ ] Get started: restructure this section, create subsections when relevant, double-check and update links where needed
    - [ ] NEW! OSeMOSYS Community data: update list of data (is it possible to automate the process?)
    - [ ] NEW! OSeMOSYS Community data: create Javascript map
+
 
 
 OSeMOSYS Documentation update
