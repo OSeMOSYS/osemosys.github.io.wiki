@@ -1,7 +1,7 @@
 Preparation:
 - [x] Write up requirements/brief for a new/refreshed website
 - [ ] Review draft requirements document (to be discussed at next meeting)
-- [ ] Check website requirements draft with Summer School attendees
+- [ ] <s>Check website requirements draft with Summer School attendees</s>
 
 
 Populate new website:
