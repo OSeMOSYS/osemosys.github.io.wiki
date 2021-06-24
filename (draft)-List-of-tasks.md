@@ -21,6 +21,8 @@ OSeMOSYS Documentation update
    - [ ] GNU MathProg
    - [ ] Python
 
+Contact update:
+   - [ ] osemosys@gmail.com vs contact@osemosys.org? 
 
 
 
